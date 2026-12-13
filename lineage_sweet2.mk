@@ -23,8 +23,8 @@ BYPASS_CHARGE_SUPPORTED := true
 TARGET_OPTIMIZED_DEXOPT := true
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_INCLUDE_LIVE_WALLPAPERS := true
-TARGET_SUPPORTED_REFRESH_RATES := 60,90,120
-HBM_NODE := /sys/class/backlight/panel0-backlight/hbm_mode
+TARGET_SUPPORTED_REFRESH_RATES := 60,120
+HBM_NODE := /sys/devices/platform/soc/soc:qcom,dsi-display/hbm
 
 PRODUCT_BRAND := Redmi
 PRODUCT_DEVICE := sweet2
